@@ -5,3 +5,6 @@ Run the tests: `pip install pytest && pytest -q`. Three tests fail today. See `I
 
 ## Run the API
 `pip install -r requirements.txt && python -m uvicorn jobfeed.api:app`, then open http://127.0.0.1:8000/docs
+
+## Live URL
+https://beep-job-feed-o8bx.onrender.com/jobs?city=Pune&q=analyst
